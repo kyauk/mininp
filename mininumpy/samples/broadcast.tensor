@@ -1,0 +1,6 @@
+A (2,3) = [[1,2,3],[4,5,6]]
+bias (3) = [10,20,30]
+add(A,bias) = [[11,22,33],[14,25,36]]
+ones (2,1) = [[1],[1]]
+matmul(transpose(add(A,bias)),ones) = [[25],[47],[69]]
+sum of product = 141
