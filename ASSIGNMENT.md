@@ -8,7 +8,7 @@ Budget **12 hours**, two hours per part. If time expires, submit the working fea
 
 Use C++17 or newer on the CPU. The standard library is available. Manage the numerical buffer with explicit ownership and RAII. Use external numerical software such as NumPy only as an offline correctness oracle. Keep BLAS, Eigen, LibTorch and other numerical dependencies out of the implementation. Limit the core to FP32, positive extents and rank one or higher.
 
-From the directory containing this handout, use CMake 3.20+, Python 3.8+, and a C++ compiler. A working GCC or Clang sanitizer runtime is needed for memory checks. Ordinary builds and tests run offline.
+The five implementation files are in `src/`. Run the assignment commands from the repository root. Use CMake 3.20+, Python 3.8+, and a C++ compiler. A working GCC or Clang sanitizer runtime is needed for memory checks. Ordinary builds and tests run offline.
 
 Start with the storage milestone. This command configures and builds its test executable automatically.
 
